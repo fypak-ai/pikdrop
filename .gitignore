@@ -4,3 +4,16 @@
 !.dev.vars.example
 .env*
 !.env.example
+
+# virtual environments
+venv/
+.venv/
+env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+*.log
+flask_app.log
